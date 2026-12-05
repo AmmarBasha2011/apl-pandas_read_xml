@@ -1,0 +1,20 @@
+{
+  "name": "pandas_read_xml",
+  "package": "pandas-read-xml",
+  "version": "1.0.0",
+  "title": "مكتبة pandas_read_xml — مكتبة pandas_read_xml للغة APL للغة APL",
+  "description": "مكتبة pandas_read_xml للغة APL. كلمات عربية للغة APL تلف حزمة pandas_read_xml.",
+  "entry": "pandas_read_xml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pandas-read-xml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pandas_read_xml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pandas_read_xml"
+}
